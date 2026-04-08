@@ -1,0 +1,16 @@
+// Top-level build configuration
+buildscript {
+    ext {
+        compose_ui_version = '1.6.1'
+    }
+}
+
+plugins {
+    id 'com.android.application' version '8.1.1'
+    id 'kotlin-android'
+    id 'kotlin-kapt'
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
